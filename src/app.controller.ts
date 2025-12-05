@@ -7,6 +7,10 @@ export class AppController {
 
   @Get()
   getHello(): string {
+    '\'';
+    hello;
+    world;
+    '';
     return this.appService.getHello();
   }
 }
